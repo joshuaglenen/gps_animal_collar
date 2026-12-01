@@ -8,9 +8,13 @@ Creates a virtual fence for an animal to roam around in with location monitored 
 ## Testing
 
 Note: need location to stabilize at least 5 seconds before can conclude true location
+
 Note: Ideally have 6 satellites with an HDOP below 2.5
+
 Note: GPS module may need up to 10 minutes to warm up for accurate data
+
 Note: Indoor accuracy +-15.03 meters ; 95th percentile deviation from mean 6.77 meters
+
 Note: Outdoor accuracy +-4.91 meters ; 95th percentile deviation from mean 2.25 meters
 
 <img width="988" height="440" alt="Walking test — seven outside-alert episodes" src="https://github.com/user-attachments/assets/16ef358c-236d-4182-830c-d6e3ade5631a" />
